@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/epigraph/favicon.ico" sizes="any" />
+    <link rel="icon" href="/epigraph/favicon.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Epigraph, the epic dependency graph: see what blocks what, for Zenhub epics and GitHub parent issues."
+    />
+    <link rel="apple-touch-icon" href="/epigraph/logo192.png" />
+    <link rel="manifest" href="/epigraph/manifest.json" />
+    <title>Epigraph</title>
+    <script type="module" crossorigin src="/epigraph/assets/index-CAMDwm3K.js"></script>
+    <link rel="stylesheet" crossorigin href="/epigraph/assets/index-C1__5Yqr.css">
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <script>
+      // Prevents flash of wrong theme on load.
+      // Reads the user preference and Chakra's resolved color mode from localStorage.
+      (function() {
+        var pref;
+        try { pref = JSON.parse(localStorage.getItem("colorModePreference")); } catch(e) {}
+        var mode = pref || "system";
+        if (mode === "system") {
+          mode = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        var cl = document.documentElement.classList;
+        cl.add(mode === "dark" ? "chakra-ui-dark" : "chakra-ui-light");
+        document.documentElement.setAttribute("data-theme", mode);
+        document.documentElement.style.colorScheme = mode;
+      })();
+    </script>
+    <div id="root"></div>
+  </body>
+</html>
